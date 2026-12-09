@@ -1,0 +1,17 @@
+{
+  "name": "safe-access",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/onewhoknows/safe-access#readme",
+  "bugs": {
+    "url": "https://github.com/onewhoknows/safe-access/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onewhoknows/safe-access.git"
+  },
+  "license": "MIT",
+  "author": "https://github.com/onewhoknows",
+  "type": "module",
+  "main": "index.ts"
+}
