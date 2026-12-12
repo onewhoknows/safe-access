@@ -1,7 +1,12 @@
 {
   "name": "@onewhoknows/safe-access",
+  "license": "MIT",
   "version": "1.0.0",
-  "description": "",
+  "description": "Type-safe access helpers",
+  "author": "https://github.com/onewhoknows",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "homepage": "https://github.com/onewhoknows/safe-access#readme",
   "bugs": {
     "url": "https://github.com/onewhoknows/safe-access/issues"
@@ -10,8 +15,25 @@
     "type": "git",
     "url": "git+https://github.com/onewhoknows/safe-access.git"
   },
-  "license": "MIT",
-  "author": "https://github.com/onewhoknows",
-  "type": "module",
-  "main": "index.ts"
+  "files": [
+    "src",
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "typecheck": "scripts lib:typecheck",
+    "build": "scripts lib:build src/index.ts",
+    "commit": "scripts commit --steps typecheck,build"
+  },
+  "devDependencies": {
+    "@onewhoknows/scripts": "github:onewhoknows/scripts#3e8f58ab533b797d2bf0d5f595c5be2b83adce22",
+    "esbuild": "^0.28.0",
+    "typescript": "^7.0.0"
+  }
 }
