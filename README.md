@@ -1,6 +1,6 @@
 # @onewhoknows/safe-access
 
-![Coverage](vitest/badge.ts)
+![Coverage](vitest/badge.svg)
 
 Type-safe array and object access for TypeScript projects that enable `noUncheckedIndexedAccess` in their `tsconfig.json`
 
