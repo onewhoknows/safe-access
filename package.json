@@ -1,13 +1,13 @@
 {
   "name": "@onewhoknows/safe-access",
-  "license": "MIT",
-  "type": "module",
   "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "author": "https://github.com/onewhoknows",
   "homepage": "https://github.com/onewhoknows/safe-access#readme",
-  "description": "Type-safe array and object access for TypeScript projects that enable noUncheckedIndexedAccess in their tsconfig.json",
+  "description": "noUncheckedIndexedAccess in tsconfig.json appends | undefined when we do array[i] or obj[key] and @onewhoknows/safe-access removes the appended | undefined",
   "bugs": {
     "url": "https://github.com/onewhoknows/safe-access/issues"
   },
@@ -15,16 +15,19 @@
     "type": "git",
     "url": "git+https://github.com/onewhoknows/safe-access.git"
   },
-  "files": [
-    "src",
-    "dist"
-  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
     "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "test:dev": "scripts test:dev",
@@ -35,7 +38,7 @@
     "build": "scripts lib:build src/index.ts && scripts test:build"
   },
   "devDependencies": {
-    "@onewhoknows/scripts": "github:onewhoknows/scripts#7631f2c22a330fa1732e0379cb5ab736468b1252",
+    "@onewhoknows/scripts": "github:onewhoknows/scripts#683ab1f275fbb05a09244a1d15ecb72b644f5662",
     "@vitest/coverage-v8": "^5.0.0",
     "esbuild": "^0.28.0",
     "typescript": "^7.0.0",
