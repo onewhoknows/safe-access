@@ -32,6 +32,7 @@
     "access": "public"
   },
   "scripts": {
+    "prepublishOnly": "npm run build",
     "lib:build": "scripts lib:build src/index.ts",
     "git:push": "npm run build && scripts git:push",
     "build": "npm run lib:build && scripts test:build"
