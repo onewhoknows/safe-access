@@ -34,11 +34,12 @@
     "test:build": "scripts test:build",
     "test:badge": "scripts test:badge",
     "typecheck": "scripts lib:typecheck",
-    "commit": "scripts commit --steps typecheck,build,test:badge",
-    "build": "scripts lib:build src/index.ts && scripts test:build"
+    "lib:build": "scripts lib:build src/index.ts",
+    "git:push": "npm run build && scripts git:push",
+    "build": "npm run lib:build && scripts test:build"
   },
   "devDependencies": {
-    "@onewhoknows/scripts": "github:onewhoknows/scripts#683ab1f275fbb05a09244a1d15ecb72b644f5662",
+    "@onewhoknows/scripts": "github:onewhoknows/scripts#5f0bf1594ec940e4c82d2bf6803ba170e697e198",
     "@vitest/coverage-v8": "^5.0.0",
     "esbuild": "^0.28.0",
     "typescript": "^7.0.0",
