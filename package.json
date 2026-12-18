@@ -19,27 +19,25 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
-    },
-    "./package.json": "./package.json"
+    }
   },
   "files": [
     "src",
-    "dist"
+    "dist",
+    "!src/**/*.test.ts",
+    "vitest/badge.svg",
+    "vitest/vitest.config.ts"
   ],
   "publishConfig": {
     "access": "public"
   },
   "scripts": {
-    "test:dev": "scripts test:dev",
-    "test:build": "scripts test:build",
-    "test:badge": "scripts test:badge",
-    "typecheck": "scripts lib:typecheck",
     "lib:build": "scripts lib:build src/index.ts",
     "git:push": "npm run build && scripts git:push",
     "build": "npm run lib:build && scripts test:build"
   },
   "devDependencies": {
-    "@onewhoknows/scripts": "github:onewhoknows/scripts#5f0bf1594ec940e4c82d2bf6803ba170e697e198",
+    "@onewhoknows/scripts": "^1.0.0",
     "@vitest/coverage-v8": "^5.0.0",
     "esbuild": "^0.28.0",
     "typescript": "^7.0.0",
